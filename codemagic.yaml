@@ -1,7 +1,7 @@
 
 workflows:
   ios-unsigned:
-    name: WainWasel iOS Test Build
+    name: towerisp iOS Test Build
     max_build_duration: 120
     instance_type: mac_mini_m2
 
